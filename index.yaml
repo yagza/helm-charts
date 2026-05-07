@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  dns-dashboard:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-05-07T15:42:50.606521688+07:00"
+    description: Helm chart for DNS Dashboard application
+    digest: fb9fbb9c516b3113b84616720560c9314e5cd5f4e19d855e91c80d6da7da34ea
+    name: dns-dashboard
+    type: application
+    urls:
+    - https://yagza.github.io/helm-charts/dns-dashboard-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-05-07T15:42:50.60468662+07:00"
